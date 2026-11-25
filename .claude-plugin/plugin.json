@@ -1,0 +1,1 @@
+{"name":"india-day-trader-skill","description":"11 Claude skills for intraday trading on NSE/BSE: scanner, news, entry, exit, time machine, risk, budget with Indian charges, Upstox executor (paper by default), alerts, results analyst, insider tracker.","version":"1.0.0","author":{"name":"Saurabh Sharma"},"license":"MIT","skills":"./"}
